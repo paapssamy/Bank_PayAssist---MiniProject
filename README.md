@@ -2,7 +2,7 @@
 
 ## AI Chatbot for Banking Payment Assistance with Behavioral Payment Shield
 
-MCA Mini Project | SRM Institute | June 2025
+MCA Mini Project | SRM Institute | May 2026
 
 ### Tech Stack
 - Backend: Python 3.10+, Flask 3.0, PyJWT, bcrypt
