@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Bank PayAssist</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- ==================== LOGIN VIEW ==================== -->
+    <div id="login-view" class="view active">
+        <div class="login-container">
+            <div class="login-header">
+                <div class="bank-icon">&#127974;</div>
+                <h1 class="brand-title">Global Bank</h1>
+                <h2 class="brand-subtitle">PayAssist</h2>
+                <p class="brand-tagline">AI-Powered Payment Assistant</p>
+            </div>
+            <div class="login-card">
+                <h3 class="form-title">Login</h3>
+                <div id="login-error" class="error-message" style="display:none;"></div>
+                <input type="email" id="login-email" placeholder="Email Address"
+                       value="papaiyasamy@globalbank.com">
+                <input type="password" id="login-password" placeholder="Password"
+                       value="Pass@123">
+                <button id="login-btn" class="primary-btn">Login</button>
+                <div class="demo-info">
+                    <p class="demo-title">Demo Credentials:</p>
+                    <p class="demo-text">Customer: papaiyasamy@globalbank.com / Pass@123</p>
+                    <p class="demo-text">Admin: admin@globalbank.com / Admin@123</p>
+                </div>
+            </div>
+            <div class="bps-footer">
+                &#128737; Protected by Behavioral Payment Shield
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== CHAT VIEW ==================== -->
+    <div id="chat-view" class="view">
+        <!-- Top Bar -->
+        <div class="chat-header">
+            <div class="header-left">
+                <span class="header-icon">&#127974;</span>
+                <div>
+                    <div class="header-title">PayAssist Chat</div>
+                    <div class="header-sub">AI Banking Assistant with BPS Protection</div>
+                </div>
+            </div>
+            <div class="header-right">
+                <span id="user-name-display" class="user-name"></span>
+                <button id="logout-btn" class="logout-btn">Logout</button>
+            </div>
+        </div>
+
+        <!-- Messages Container -->
+        <div id="messages-container" class="messages-container"></div>
+
+        <!-- Quick Reply Buttons -->
+        <div class="quick-replies">
+            <button class="quick-btn" data-msg="Check my balance">Check Balance</button>
+            <button class="quick-btn" data-msg="Transfer money">Transfer Money</button>
+            <button class="quick-btn" data-msg="Pay bill">Pay Bill</button>
+            <button class="quick-btn" data-msg="Show my transaction history">History</button>
+            <button class="quick-btn" data-msg="Help">Help</button>
+        </div>
+
+        <!-- Input Bar -->
+        <div class="input-bar">
+            <input type="text" id="chat-input" placeholder="Type your message..."
+                   autocomplete="off">
+            <button id="send-btn" class="send-btn">
+                <span id="send-icon">&#10148;</span>
+                <span id="send-spinner" class="spinner" style="display:none;"></span>
+            </button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
